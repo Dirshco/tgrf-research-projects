@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light dark" />
 <link rel="icon" href="data:," />
-<title>Research Projects for PALTmed27 (AMDA) — TGRF</title>
+<title>TGRF Research Projects — Fellow Project Guide</title>
 <style>
   :root{
     --bg:#f7f8f7; --surface:#ffffff; --surface-2:#eef3f1; --ink:#16201d; --muted:#5a6b66; --line:#d9e2de;
@@ -99,6 +99,36 @@
   .conf-note{margin-top:14px;background:var(--amber-bg);border:1px solid var(--line);border-radius:10px;padding:12px 14px;font-size:14.5px;color:var(--amber-ink)}
   footer{margin-top:36px;padding-top:20px;border-top:1px solid var(--line);color:var(--muted);font-size:14px;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
   footer p{margin:0;max-width:640px} footer .link-note{margin-top:4px}
+
+/* ===== Dec 23, 2026 professional redesign ===== */
+:root{--bg:#f4f7f5;--surface:#ffffff;--surface-2:#edf4f1;--ink:#14231f;--muted:#5d6f69;--line:#dce7e2;--teal:#0b6b5c;--teal-dark:#084f43;--mint:#dff3ec;--amber:#b7791f;--shadow:0 10px 30px rgba(16,55,45,.08);--shadow-hover:0 18px 42px rgba(16,55,45,.14)}
+@media(prefers-color-scheme:dark){:root{--bg:#0f1714;--surface:#18231f;--surface-2:#1f2d28;--ink:#edf5f1;--muted:#a9bcb4;--line:#2b3d36;--teal:#45c7ad;--teal-dark:#8fe3d2;--mint:#173a31;--shadow:0 10px 30px rgba(0,0,0,.28);--shadow-hover:0 18px 42px rgba(0,0,0,.38)}}
+html{scroll-behavior:smooth}body{background:radial-gradient(900px 420px at 15% -80px,rgba(11,107,92,.14),transparent 60%),radial-gradient(760px 380px at 90% -60px,rgba(183,121,31,.12),transparent 55%),var(--bg)}
+.deadline,header,.overview{display:none!important}.wrap{max-width:1180px;padding:0 20px 64px}
+.topbar{position:sticky;top:0;z-index:50;margin:0 -20px;padding:12px 20px;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.topbar-inner{max-width:1180px;margin:auto;display:flex;align-items:center;gap:18px;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:11px;min-width:max-content}.brand-mark{width:40px;height:40px;border-radius:13px;display:grid;place-items:center;background:linear-gradient(135deg,var(--teal),#15947c);color:#fff;font-weight:900;letter-spacing:.02em;box-shadow:var(--shadow)}.brand b{display:block;line-height:1.05}.brand span{display:block;color:var(--muted);font-size:12.5px;margin-top:2px}
+.tabs{display:flex;gap:6px;overflow-x:auto;padding:3px;scrollbar-width:none}.tabs::-webkit-scrollbar{display:none}.tab{border:1px solid transparent;background:transparent;color:var(--muted);font:inherit;font-weight:750;font-size:14px;padding:9px 13px;border-radius:999px;cursor:pointer;white-space:nowrap;transition:.18s}.tab:hover{color:var(--ink);background:var(--surface)}.tab[aria-selected="true"]{background:var(--teal);color:#fff;box-shadow:var(--shadow)}@media(prefers-color-scheme:dark){.tab[aria-selected="true"]{color:#071713}}
+.hero{margin:28px 0 22px;padding:clamp(28px,5vw,54px);border-radius:30px;color:#fff;background:linear-gradient(135deg,#073f35 0%,#0b6b5c 58%,#12806c 100%);box-shadow:0 24px 60px rgba(7,63,53,.24);position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;width:420px;height:420px;border-radius:50%;right:-150px;top:-210px;background:rgba(255,255,255,.11);box-shadow:-90px 120px 0 rgba(255,255,255,.06)}
+.hero .eyebrow{position:relative;z-index:1;text-transform:uppercase;letter-spacing:.14em;font-size:12px;font-weight:850;opacity:.82;margin:0 0 12px}.hero h1{position:relative;z-index:1;color:#fff;font-size:clamp(36px,6vw,64px);max-width:760px;margin:0}.hero .sub{position:relative;z-index:1;font-size:clamp(16px,2vw,20px);line-height:1.55;max-width:700px;color:rgba(255,255,255,.88);margin:16px 0 26px}
+.hero-actions{position:relative;z-index:1;display:flex;flex-wrap:wrap;gap:11px}.hero-btn{border:0;border-radius:999px;padding:12px 18px;font:inherit;font-weight:800;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:8px}.hero-btn.primary{background:#fff;color:#084f43}.hero-btn.ghost{background:rgba(255,255,255,.13);color:#fff;border:1px solid rgba(255,255,255,.32)}
+.stats{position:relative;z-index:1;display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:30px}.stat{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.18);border-radius:18px;padding:16px}.stat b{display:block;font-size:25px;line-height:1}.stat span{display:block;margin-top:6px;color:rgba(255,255,255,.8);font-size:13px;line-height:1.35}
+.searchbar{display:flex;align-items:center;gap:10px;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:8px 10px 8px 18px;box-shadow:var(--shadow);margin:0 0 24px}.searchbar span{color:var(--muted);font-weight:800}.searchbar input{flex:1;min-width:0;border:0;outline:0;background:transparent;color:var(--ink);font:inherit;font-size:16px;padding:8px 2px}.searchbar button{border:0;background:var(--surface-2);color:var(--ink);border-radius:999px;padding:9px 14px;font:inherit;font-weight:750;cursor:pointer}
+.panel{display:none}.panel.active{display:block;animation:fade .22s ease}@keyframes fade{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+.dash-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:18px;margin:18px 0}.dash-card{background:var(--surface);border:1px solid var(--line);border-radius:24px;padding:24px;box-shadow:var(--shadow)}.dash-card h2{font-family:Georgia,serif;font-size:26px;margin:0 0 8px}.dash-card>p{color:var(--muted);margin:0 0 18px}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.step{background:var(--surface-2);border-radius:18px;padding:17px}.step i{display:grid;place-items:center;width:34px;height:34px;border-radius:11px;background:var(--teal);color:#fff;font-style:normal;font-weight:900;margin-bottom:12px}.step b{display:block;margin-bottom:5px}.step span{color:var(--muted);font-size:14px;line-height:1.45}
+.deadline-list{display:grid;gap:10px}.deadline-item{display:flex;gap:13px;align-items:center;width:100%;text-align:left;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:16px;padding:13px;cursor:pointer;font:inherit;transition:.18s}.deadline-item:hover{transform:translateY(-1px);box-shadow:var(--shadow)}.datebox{flex:0 0 58px;text-align:center;background:var(--mint);color:var(--teal-dark);border-radius:13px;padding:8px 4px}.datebox b{display:block;font-size:20px;line-height:1}.datebox span{font-size:11px;font-weight:850;text-transform:uppercase;letter-spacing:.07em}.deadline-item small{display:block;color:var(--muted);margin-top:2px}
+.browse-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin:18px 0}.browse{border:1px solid var(--line);background:var(--surface);color:var(--ink);text-align:left;border-radius:24px;padding:22px;cursor:pointer;font:inherit;box-shadow:var(--shadow);transition:.18s}.browse:hover{transform:translateY(-3px);box-shadow:var(--shadow-hover)}.browse .icon{width:46px;height:46px;border-radius:15px;display:grid;place-items:center;font-size:23px;margin-bottom:16px}.browse h3{margin:0 0 7px;font-size:19px}.browse p{margin:0;color:var(--muted);font-size:14.5px;line-height:1.5}.browse strong{display:block;margin-top:16px;color:var(--teal)}
+.section-label,.alz-head,.more-head,.conf-head{margin-top:8px;padding-top:8px;border-top:0}.alz-head h2,.more-head h2,.conf-head h2{font-size:clamp(28px,4vw,40px)}.alz-head>p,.more-head>p,.conf-head>p{max-width:820px}
+.grid,.alz-grid,.more-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.grid .card:last-child{grid-column:auto}.more-grid .card:last-child{grid-column:auto}
+.card{border-radius:24px;box-shadow:var(--shadow);transition:transform .18s,box-shadow .18s;display:flex;flex-direction:column}.card:hover{transform:translateY(-3px);box-shadow:var(--shadow-hover)}.card-top{padding:22px 22px 0}.card-body{padding:14px 22px 22px;display:flex;flex-direction:column;flex:1}.card h3{font-size:20px}.num{border-radius:15px}.target-box{border-radius:15px}.status{border-radius:15px;margin-top:auto}
+.project-details{margin-top:14px;border-top:1px solid var(--line);padding-top:12px}.project-details summary{cursor:pointer;font-weight:850;color:var(--teal);list-style:none;display:flex;justify-content:space-between;align-items:center}.project-details summary::-webkit-details-marker{display:none}.project-details summary:after{content:"+";font-size:22px;line-height:1}.project-details[open] summary:after{content:"–"}.project-details .files{border-top:0;padding-top:14px}.project-details .findings{margin:14px 0}
+.shared{border-radius:24px;box-shadow:var(--shadow)}.conf-wrap{border-radius:24px;box-shadow:var(--shadow)}table.conf th{background:var(--surface-2)}table.conf tr:hover td{background:color-mix(in srgb,var(--surface-2) 55%,transparent)}
+.empty{display:none;background:var(--surface);border:1px dashed var(--line);border-radius:20px;padding:28px;text-align:center;color:var(--muted);margin:18px 0}.empty.show{display:block}
+footer{margin-top:42px}
+@media(max-width:900px){.topbar-inner{align-items:flex-start;flex-direction:column;gap:10px}.tabs{width:100%}.stats{grid-template-columns:repeat(2,1fr)}.dash-grid{grid-template-columns:1fr}.steps{grid-template-columns:repeat(2,1fr)}.browse-grid{grid-template-columns:repeat(2,1fr)}.grid,.alz-grid,.more-grid{grid-template-columns:1fr}}
+@media(max-width:560px){.wrap{padding:0 14px 48px}.topbar{margin:0 -14px;padding:11px 14px}.hero{border-radius:24px;padding:28px 22px}.stats,.steps,.browse-grid{grid-template-columns:1fr}.stat{padding:14px}.searchbar{border-radius:20px}.brand span{display:none}}
 </style>
 </head>
 <body>
@@ -490,7 +520,101 @@
   </footer>
 </div>
 <script>
-(function(){var el=document.getElementById('countdown');if(!el)return;var d=new Date('2027-01-06T23:59:59-05:00');var ms=d-new Date();if(ms<=0){el.textContent='Deadline passed';return;}var days=Math.ceil(ms/86400000);el.textContent=days+(days===1?' day left':' days left');})();
+(function(){
+  const wrap=document.querySelector('.wrap');
+  const conf=document.querySelector('.conf-head');
+  const paltLabel=document.querySelector('.section-label');
+  const paltGrid=document.querySelector('.grid');
+  const alz=document.querySelector('.alz-head');
+  const sections=[...document.querySelectorAll('.more-head')];
+  const more=sections[0], sdoh=sections[1];
+  const footer=document.querySelector('footer');
+  if(!wrap||!conf||!alz||!more||!sdoh) return;
+
+  const topbar=document.createElement('div'); topbar.className='topbar';
+  topbar.innerHTML=`<div class="topbar-inner"><div class="brand"><div class="brand-mark">T</div><div><b>TGRF Research</b><span>Fellow project guide · Updated Dec 23, 2026</span></div></div>
+  <nav class="tabs" role="tablist" aria-label="Project guide sections">
+    ${[['overview','Overview'],['all','All projects'],['deadlines','Deadlines'],['alz','Alzheimer’s'],['sdoh','SDOH'],['more','AGS & more']].map(([id,label])=>`<button class="tab" role="tab" data-tab="${id}" aria-selected="${id==='overview'}">${label}</button>`).join('')}
+  </nav></div>`;
+
+  const hero=document.createElement('section'); hero.className='hero';
+  hero.innerHTML=`<p class="eyebrow">Telegeriatric Research Fellowship</p><h1>Find your project. Start with the guide. Build as a team.</h1>
+  <p class="sub">A simple home for TGRF fellow projects, deadlines, project sheets, draft abstracts, and team roles.</p>
+  <div class="hero-actions"><button class="hero-btn primary" data-go="all">Browse projects →</button><button class="hero-btn ghost" data-go="deadlines">See deadlines</button></div>
+  <div class="stats"><div class="stat"><b>13</b><span>active Dec 21 project teams</span></div><div class="stat"><b>Jan 3</b><span>AGS3 · HOPA abstracts due</span></div><div class="stat"><b>Jan 11</b><span>AAIC + Chicago abstracts due</span></div><div class="stat"><b>Jan 13</b><span>AGS1 + AGS2 · SER abstracts due</span></div></div>`;
+
+  const search=document.createElement('div'); search.className='searchbar';
+  search.innerHTML=`<span>⌕</span><input id="project-search" type="search" placeholder="Search projects, fellows, conferences…" aria-label="Search projects"><button type="button" id="clear-search">Clear</button>`;
+
+  const overview=document.createElement('section'); overview.className='panel active'; overview.dataset.panel='overview';
+  overview.innerHTML=`
+  <div class="dash-grid">
+    <div class="dash-card"><h2>Start here</h2><p>Every active team has a project sheet. Keep it simple:</p>
+      <div class="steps">
+        <div class="step"><i>1</i><b>Open the sheet</b><span>Start with Abstract &amp; Guide.</span></div>
+        <div class="step"><i>2</i><b>Meet your team</b><span>Use the Team tab for roles.</span></div>
+        <div class="step"><i>3</i><b>Edit together</b><span>Check data, variables, findings.</span></div>
+        <div class="step"><i>4</i><b>Submit &amp; present</b><span>Final draft needs Dr. Nadir’s approval.</span></div>
+      </div>
+    </div>
+    <div class="dash-card"><h2>Next deadlines</h2><p>Tap a deadline to see the full conference list.</p><div class="deadline-list">
+      ${[['JAN','3','HOPA — AGS3','Internal draft Dec 29'],['JAN','6','PALTmed27 posters','Albuquerque · Mar 18–20'],['JAN','11','AAIC + Chicago','5 Alz posters · PPI · C. difficile'],['JAN','13','SER Detroit — AGS1 + AGS2','Internal draft Jan 8']].map(d=>`<button class="deadline-item" data-go="deadlines"><span class="datebox"><span>${d[0]}</span><b>${d[1]}</b></span><span><b>${d[2]}</b><small>${d[3]}</small></span></button>`).join('')}
+    </div></div>
+  </div>
+  <div class="browse-grid">
+    ${[['🧠','#efe9f7','Alzheimer’s posters','5 AAIC projects · teams assigned','alz'],['🏘️','#e6f4ea','SDOH projects','5 social-determinants projects','sdoh'],['💊','#e8eef7','AGS & more','Medicare Part D + other fellow projects','more'],['🗓️','#fdf3d7','Conference deadlines','All 2027 targets in date order','deadlines']].map(c=>`<button class="browse" data-go="${c[4]}"><span class="icon" style="background:${c[1]}">${c[0]}</span><h3>${c[2]}</h3><p>${c[3]}</p><strong>Open →</strong></button>`).join('')}
+  </div>`;
+
+  function makePanel(id,nodes){const panel=document.createElement('section');panel.className='panel';panel.dataset.panel=id;nodes.forEach(n=>{if(n)panel.appendChild(n)});return panel;}
+  const deadlines=makePanel('deadlines',[conf]);
+  const alzPanel=makePanel('alz',[alz]);
+  const sdohPanel=makePanel('sdoh',[sdoh]);
+  const morePanel=makePanel('more',[paltLabel,paltGrid,more]);
+  const empty=document.createElement('div');empty.className='empty';empty.textContent='No projects match that search. Try a fellow name, project, or conference.';
+
+  wrap.prepend(topbar,hero,search,overview,deadlines,alzPanel,sdohPanel,morePanel,empty);
+  if(footer) wrap.appendChild(footer);
+
+  // Compact cards: keep the essentials visible; move findings/files/long text into Details.
+  document.querySelectorAll('article.card').forEach(card=>{
+    const body=card.querySelector('.card-body'); if(!body) return;
+    const details=document.createElement('details'); details.className='project-details';
+    details.innerHTML='<summary>Details &amp; files</summary>';
+    [...body.children].forEach(child=>{
+      const keep=child.classList.contains('short-note')||child.classList.contains('target-box')||child.classList.contains('status');
+      if(!keep) details.appendChild(child);
+    });
+    if(details.children.length>1) body.appendChild(details);
+  });
+
+  const tabs=[...document.querySelectorAll('.tab')];
+  const panels={overview,deadlines,alz:alzPanel,sdoh:sdohPanel,more:morePanel};
+  function activate(id,updateHash=true){
+    tabs.forEach(t=>t.setAttribute('aria-selected',String(t.dataset.tab===id)));
+    Object.entries(panels).forEach(([key,panel])=>panel.classList.toggle('active',id==='all'?key!=='overview'&&key!=='deadlines':key===id));
+    if(updateHash) history.replaceState(null,'','#'+id);
+    window.scrollTo({top:0,behavior:'smooth'});
+  }
+  tabs.forEach(t=>t.addEventListener('click',()=>activate(t.dataset.tab)));
+  document.addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(b)activate(b.dataset.go);});
+
+  const input=document.getElementById('project-search');
+  function filter(){
+    const q=input.value.trim().toLowerCase(); let visible=0;
+    if(q) activate('all',false);
+    document.querySelectorAll('article.card').forEach(card=>{
+      const show=!q||card.textContent.toLowerCase().includes(q);
+      card.style.display=show?'':'none'; if(show)visible++;
+    });
+    empty.classList.toggle('show',!!q&&visible===0);
+  }
+  input.addEventListener('input',filter);
+  document.getElementById('clear-search').addEventListener('click',()=>{input.value='';filter();activate('overview');});
+
+  const start=(location.hash||'').replace('#','');
+  if(['overview','all','deadlines','alz','sdoh','more'].includes(start)) activate(start,false);
+  if(start==='conferences') activate('deadlines',false);
+})();
 </script>
 </body>
 </html>
